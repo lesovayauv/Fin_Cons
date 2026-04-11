@@ -1,0 +1,8 @@
+{
+  "name": "fin-cons",
+  "private": true,
+  "description": "Лендинг: GSAP подключается с CDN в index.html; npm install нужен для локальной копии типов/редактора.",
+  "dependencies": {
+    "gsap": "^3.12.5"
+  }
+}

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Финансовый консультант | Лесовая Юлия и команда</title>
+  <meta name="description" content="Помогаем собственникам и финансовым директорам выстроить систему управления финансами и видеть реальную картину в цифрах.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <p class="section-label">Первый экран</p>
+        <h1 class="marquee-heading">
+          <span class="sr-only">Финансы бизнеса, в которых можно разобраться</span>
+          <span class="marquee-heading__static" aria-hidden="true">Финансы бизнеса, в которых можно разобраться</span>
+          <span class="marquee-heading__viewport" aria-hidden="true">
+            <span class="marquee-heading__track">
+              <span class="marquee-heading__item">Финансы бизнеса, в которых можно разобраться</span>
+              <span class="marquee-heading__item">Финансы бизнеса, в которых можно разобраться</span>
+            </span>
+          </span>
+        </h1>
+        <p class="lead">
+          Помогаем собственникам и финансовым директорам увидеть реальную картину в цифрах,
+          найти узкие места и выстроить систему управления финансами.
+        </p>
+        <div class="hero-meta">
+          <p><strong>Лесовая Юлия и команда</strong></p>
+          <p>25 лет в корпоративных финансах</p>
+          <p>Онлайн и офлайн</p>
+          <p>Разовые консультации и сопровождение</p>
+        </div>
+        <button type="button" class="button" data-open-modal="modal-contact">Записаться на диагностическую встречу</button>
+        <p class="note">Без обязательств. Спокойно разберем вашу ситуацию.</p>
+      </div>
+      <figure class="hero__figure">
+        <div class="hero__photo-frame">
+          <img
+            class="hero__photo"
+            src="мое фото 1.JPG"
+            alt="Лесовая Юлия, финансовый консультант"
+            width="1200"
+            height="1600"
+            loading="eager"
+            decoding="async"
+          >
+        </div>
+        <figcaption class="hero__caption" aria-hidden="true">Лесовая Юлия</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="requests">
+      <div class="container">
+        <p class="section-label">С какими запросами работаем</p>
+        <h2>Когда с финансами есть ощущение неопределенности</h2>
+        <p>Вы можете узнать себя в этом:</p>
+        <ul class="flowing-list" data-flowing-speed="14">
+          <li>Отчеты есть, но на них сложно опираться.</li>
+          <li>Прибыль есть, но денег регулярно не хватает.</li>
+          <li>Нет ясности, где бизнес теряет.</li>
+          <li>Цифры собираются вручную и занимают много времени.</li>
+          <li>Финансы завязаны на одном человеке.</li>
+          <li>Бизнес растет, а система нет.</li>
+          <li>Сложно принимать решения на основе данных.</li>
+        </ul>
+        <p class="emphasis">
+          Если вы устали "чувствовать" вместо того, чтобы понимать - это хороший момент,
+          чтобы разобраться.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="audience">
+      <div class="container">
+        <p class="section-label">Для кого эта работа</p>
+        <h2>Подходит, если вы отвечаете за бизнес и его деньги</h2>
+        <ul class="flowing-list" data-flowing-speed="16">
+          <li>Собственники малого и среднего бизнеса.</li>
+          <li>Финансовые директора.</li>
+          <li>Предприниматели и стартапы на этапе роста.</li>
+        </ul>
+        <p>
+          Если вам важно видеть реальную финансовую картину и управлять ей, а не просто
+          реагировать - мы можем быть полезны.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="container">
+        <p class="section-label">Результаты работы</p>
+        <h2>Что меняется</h2>
+        <ul class="flowing-list" data-flowing-speed="14">
+          <li>Появляется понятная и прозрачная финансовая картина.</li>
+          <li>Становится видно, где бизнес теряет деньги.</li>
+          <li>Решения принимаются на основе цифр, а не догадок.</li>
+          <li>Снижается хаос в процессах.</li>
+          <li>Уменьшается зависимость от отдельных сотрудников.</li>
+          <li>Появляется система, которую можно масштабировать.</li>
+        </ul>
+        <p>Мы не даем универсальных рецептов, но помогаем выстроить устойчивую основу.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="process">
+      <div class="container">
+        <p class="section-label">Как проходит работа</p>
+        <h2>Понятный и спокойный процесс</h2>
+        <ol class="flowing-list" data-flowing-speed="18">
+          <li><strong>Диагностическая встреча:</strong> знакомимся и разбираем текущую ситуацию.</li>
+          <li><strong>Финансовый аудит:</strong> анализируем систему, отчетность и процессы.</li>
+          <li><strong>Рекомендации:</strong> показываем узкие места и возможные решения.</li>
+          <li><strong>Сопровождение:</strong> по желанию помогаем внедрить изменения в работу.</li>
+        </ol>
+        <p>Формат - онлайн и офлайн.</p>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="container">
+        <p class="section-label">Подход и методы</p>
+        <h2>Без усложнения и ломки системы</h2>
+        <p>В работе используем:</p>
+        <ul class="flowing-list" data-flowing-speed="15">
+          <li>Аудит действующей финансовой системы.</li>
+          <li>Постановку управленческого учета.</li>
+          <li>Оптимизацию затрат.</li>
+          <li>Выстраивание финансовой структуры.</li>
+        </ul>
+        <p>Опираемся на практический опыт, а не теорию.</p>
+        <p>Сохраняем то, что уже работает, и аккуратно улучшаем остальное.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="cases">
+      <div class="container">
+        <p class="section-label">Кейсы</p>
+        <h2>Примеры задач, с которыми приходят</h2>
+        <article class="card">
+          <h3>Кейс 1</h3>
+          <p>Компания не понимала, куда уходит прибыль.</p>
+          <button type="button" class="card-more" data-open-modal="modal-case-1">Подробнее</button>
+          <ul>
+            <li>Выстроили управленческий учет.</li>
+            <li>Выявили убыточные направления.</li>
+            <li>Собственник начал принимать решения на основе цифр.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Кейс 2</h3>
+          <p>Быстро растущий бизнес без финансовой системы.</p>
+          <button type="button" class="card-more" data-open-modal="modal-case-2">Подробнее</button>
+          <ul>
+            <li>Внедрили структуру учета и контроля.</li>
+            <li>Снизили кассовые разрывы.</li>
+            <li>Появилась предсказуемость в финансах.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label">О специалисте</p>
+        <h2>Лесовая Юлия и команда</h2>
+        <p>25 лет опыта в корпоративных финансах.</p>
+        <p>Работа в крупной нефтяной компании.</p>
+        <p>
+          Знаем финансовую систему бизнеса изнутри - от операционных процессов до
+          управленческих решений.
+        </p>
+        <p>
+          Разрабатываем методологию и помогаем выстраивать финансовые системы, на которые
+          можно опереться.
+        </p>
+        <p>Работаем аккуратно, конфиденциально и без лишнего давления.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="objections">
+      <div class="container">
+        <p class="section-label">Сомнения - это нормально</p>
+        <h2>Что часто останавливает перед обращением</h2>
+        <dl>
+          <dt>У нас, наверное, все слишком запущено.</dt>
+          <dd>Чаще всего это не так. Разберемся спокойно.</dd>
+          <dt>Придется все переделывать.</dt>
+          <dd>Обычно достаточно доработать и упростить.</dd>
+          <dt>Это будет сложно и непонятно.</dt>
+          <dd>Мы объясняем простым языком.</dd>
+          <dt>Мне будут навязывать решения.</dt>
+          <dd>Решения всегда остаются за вами.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <p class="section-label">Формат и стоимость</p>
+        <h2>Как можно работать</h2>
+        <ul>
+          <li>Диагностическая встреча.</li>
+          <li>Разовые консультации.</li>
+          <li>Сопровождение.</li>
+        </ul>
+        <p>Формат: онлайн и офлайн.</p>
+        <p>Стоимость обсуждается индивидуально - зависит от задачи и объема работы.</p>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="reviews">
+      <div class="container">
+        <p class="section-label">Отзывы</p>
+        <h2>Что говорят клиенты</h2>
+        <blockquote>
+          Стало понятно, что происходит с деньгами. До этого работали почти вслепую.
+        </blockquote>
+        <blockquote>
+          Появилась система, на которую можно опереться. Стало спокойнее принимать решения.
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <p class="section-label">FAQ</p>
+        <h2>Частые вопросы</h2>
+        <dl>
+          <dt>Нужно ли готовиться к встрече?</dt>
+          <dd>Нет, достаточно вашего понимания ситуации.</dd>
+          <dt>Если у нас нет нормальной отчетности?</dt>
+          <dd>Это нормально. Начнем с того, что есть.</dd>
+          <dt>Сколько времени занимает работа?</dt>
+          <dd>Зависит от задачи - обсудим на первой встрече.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section-accent" id="contact">
+      <div class="container">
+        <p class="section-label">Финальный блок</p>
+        <h2>Можно начать с одного разговора</h2>
+        <p>Без давления и обязательств.</p>
+        <p>Разберем вашу ситуацию и посмотрим, какие есть варианты.</p>
+        <button type="button" class="button button-light" data-open-modal="modal-contact">Записаться на диагностическую встречу</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© Лесовая Юлия и команда. Финансовое консультирование для бизнеса.</p>
+    </div>
+  </footer>
+
+  <dialog id="modal-intro" class="modal modal--intro" aria-labelledby="modal-intro-title">
+    <div class="modal__inner">
+      <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">×</button>
+      <h2 id="modal-intro-title" class="modal__title">Добро пожаловать</h2>
+      <p class="modal__text">
+        Здесь собрана структура запросов, процесса и форматов работы. Если хотите сразу перейти к записи —
+        нажмите кнопку внизу окна или в любом блоке «Записаться».
+      </p>
+      <button type="button" class="button modal__action" data-modal-close>Понятно</button>
+    </div>
+  </dialog>
+
+  <dialog id="modal-contact" class="modal" aria-labelledby="modal-contact-title">
+    <div class="modal__inner">
+      <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">×</button>
+      <h2 id="modal-contact-title" class="modal__title">Диагностическая встреча</h2>
+      <p class="modal__text">
+        Расскажите кратко о компании и задаче — свяжемся и предложим удобное время. Контакты для связи подставьте
+        сюда сами (телефон, мессенджер, почта).
+      </p>
+      <p class="modal__text modal__text--dim">Окно можно закрыть по крестику, клику вне окна или клавише Escape.</p>
+      <a class="button" href="#contact" data-modal-close>Перейти к блоку контактов на странице</a>
+    </div>
+  </dialog>
+
+  <dialog id="modal-case-1" class="modal" aria-labelledby="modal-case-1-title">
+    <div class="modal__inner">
+      <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">×</button>
+      <h2 id="modal-case-1-title" class="modal__title">Кейс 1</h2>
+      <p class="modal__text">Компания не понимала, куда уходит прибыль.</p>
+      <ul class="modal__list">
+        <li>Выстроили управленческий учет.</li>
+        <li>Выявили убыточные направления.</li>
+        <li>Собственник начал принимать решения на основе цифр.</li>
+      </ul>
+      <button type="button" class="button button--ghost" data-modal-close>Закрыть</button>
+    </div>
+  </dialog>
+
+  <dialog id="modal-case-2" class="modal" aria-labelledby="modal-case-2-title">
+    <div class="modal__inner">
+      <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">×</button>
+      <h2 id="modal-case-2-title" class="modal__title">Кейс 2</h2>
+      <p class="modal__text">Быстро растущий бизнес без финансовой системы.</p>
+      <ul class="modal__list">
+        <li>Внедрили структуру учета и контроля.</li>
+        <li>Снизили кассовые разрывы.</li>
+        <li>Появилась предсказуемость в финансах.</li>
+      </ul>
+      <button type="button" class="button button--ghost" data-modal-close>Закрыть</button>
+    </div>
+  </dialog>
+</body>
+</html>
